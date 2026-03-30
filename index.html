@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="hu">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Caferol Kávézó Bistro</title>
+    <meta
+      name="description"
+      content="Fiatalos, modern, kétnyelvű weboldal a Caferol Kávézó Bistro számára. Brunch, specialty coffee, Budapest, Andrássy út 79."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Cormorant+Garamond:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-glow page-glow-1"></div>
+    <div class="page-glow page-glow-2"></div>
+
+    <header class="site-header">
+      <div class="container nav-shell">
+        <a href="#home" class="brand" aria-label="Caferol home">
+          <span class="brand-mark">
+            <img src="assets/logo.png" alt="Caferol logo" />
+          </span>
+          <span class="brand-text">
+            <strong>Caferol</strong>
+            <small data-i18n="brand_sub">Kávézó Bistro</small>
+          </span>
+        </a>
+
+        <nav class="desktop-nav">
+          <a href="#story" data-i18n="nav_story">Rólunk</a>
+          <a href="#signatures" data-i18n="nav_signature">Ajánlat</a>
+          <a href="#menu" data-i18n="nav_menu">Menü</a>
+          <a href="#gallery" data-i18n="nav_gallery">Galéria</a>
+          <a href="#contact" data-i18n="nav_contact">Elérhetőségek</a>
+        </nav>
+
+        <div class="nav-actions">
+          <button id="langToggle" class="lang-toggle" type="button" aria-label="Language switch">HU / EN</button>
+          <a href="#contact" class="btn btn-primary desktop-only" data-i18n="nav_cta">Látogass el hozzánk</a>
+          <button id="menuToggle" class="menu-toggle" type="button" aria-label="Open menu">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobileMenu" class="mobile-menu">
+        <a href="#story" data-i18n="nav_story">Rólunk</a>
+        <a href="#signatures" data-i18n="nav_signature">Ajánlat</a>
+        <a href="#menu" data-i18n="nav_menu">Menü</a>
+        <a href="#gallery" data-i18n="nav_gallery">Galéria</a>
+        <a href="#contact" data-i18n="nav_contact">Elérhetőségek</a>
+        <a href="#contact" class="btn btn-primary" data-i18n="nav_cta">Látogass el hozzánk</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-backdrop"></div>
+        <div class="container hero-grid">
+          <div class="hero-copy reveal">
+            <p class="eyebrow" data-i18n="hero_eyebrow">Budapest brunch, specialty coffee, all day easy vibe</p>
+            <h1 data-i18n="hero_title">
+              Egy fiatalos brunch hely, ami végre online is olyan jó benyomást kelt, mint élőben.
+            </h1>
+            <p class="hero-text" data-i18n="hero_text">
+              Sötétebb, karakteresebb, modernebb hangulat. Erős képek, rendezett szekciók, kétnyelvű felület és egy tiszta
+              elérhetőségek rész beépített térképpel.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#contact" data-i18n="hero_cta_primary">Útvonal és kapcsolat</a>
+              <a class="btn btn-secondary" href="#menu" data-i18n="hero_cta_secondary">Menü kiemelések</a>
+            </div>
+            <div class="hero-stats">
+              <article>
+                <strong>4.9 ★</strong>
+                <span data-i18n="stat_rating">vendégértékelés</span>
+              </article>
+              <article>
+                <strong>1062</strong>
+                <span data-i18n="stat_address">Budapest, Andrássy út 79.</span>
+              </article>
+              <article>
+                <strong>HU / EN</strong>
+                <span data-i18n="stat_lang">magyar és angol nyelv</span>
+              </article>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal">
+            <div class="hero-card hero-card-main">
+              <img src="assets/storefront.jpg" alt="Caferol Kávézó Bistro exterior" />
+            </div>
+            <div class="hero-card hero-card-top">
+              <img src="assets/fruit-plate.jpg" alt="Fresh fruit brunch plate" />
+            </div>
+            <div class="hero-card hero-card-bottom">
+              <img src="assets/croissant.jpg" alt="Croissant sandwich" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="story section section-dark" id="story">
+        <div class="container story-grid">
+          <div class="story-visual reveal">
+            <div class="story-photo story-photo-large">
+              <img src="assets/avocado-toast.jpg" alt="Avocado toast with salmon" />
+            </div>
+            <div class="story-photo story-photo-small">
+              <img src="assets/quiche.jpg" alt="Quiche and salad" />
+            </div>
+          </div>
+          <div class="story-copy reveal">
+            <p class="eyebrow" data-i18n="story_eyebrow">Caferol mood</p>
+            <h2 data-i18n="story_title">Nem széteső, nem olcsó hatású, nem túlzsúfolt. Inkább lendületes, tiszta és emlékezetes.</h2>
+            <p data-i18n="story_text_1">
+              Ez az irány egy modernebb, vizuálisan erősebb Caferol oldalhoz készült. Több ritmus, több levegő, jobb arányok,
+              sötét prémium alap, a logó kék világához igazított fiatalos accent színekkel.
+            </p>
+            <p data-i18n="story_text_2">
+              A hangsúly a brunch élményen, a specialty coffee hangulaton és a könnyen elérhető információkon van. Nem kell
+              vadászni a címre, a telefonra vagy a térképre.
+            </p>
+            <div class="story-points">
+              <div class="point-card">
+                <span>01</span>
+                <p data-i18n="point_1">Kétnyelvű felület egy kattintással</p>
+              </div>
+              <div class="point-card">
+                <span>02</span>
+                <p data-i18n="point_2">Látványos, de stabil reszponzív layout</p>
+              </div>
+              <div class="point-card">
+                <span>03</span>
+                <p data-i18n="point_3">Elérhetőségek külön szekcióban, Google Maps blokkal</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="signatures section" id="signatures">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow" data-i18n="signature_eyebrow">Signature picks</p>
+            <h2 data-i18n="signature_title">A fogások, amik már képen is megcsinálják az étvágyat.</h2>
+          </div>
+
+          <div class="signature-grid">
+            <article class="signature-card reveal">
+              <div class="signature-image"><img src="assets/soup.jpg" alt="Soup and bread" /></div>
+              <div class="signature-copy">
+                <span class="tag" data-i18n="tag_comfort">Comfort</span>
+                <h3 data-i18n="sig_1_title">Gulyásleves kovászos kenyérrel</h3>
+                <p data-i18n="sig_1_text">Otthonos, karakteres, meleg és erős vizuális fogás a dél körüli brunch ritmushoz.</p>
+              </div>
+            </article>
+
+            <article class="signature-card reveal">
+              <div class="signature-image"><img src="assets/avocado-toast.jpg" alt="Avocado toast with salmon" /></div>
+              <div class="signature-copy">
+                <span class="tag" data-i18n="tag_fresh">Fresh</span>
+                <h3 data-i18n="sig_2_title">Avokádós toast lazaccal</h3>
+                <p data-i18n="sig_2_text">Színes, könnyű, modern. Pont az a tányér, amihez jól áll a fiatalos prémium design.</p>
+              </div>
+            </article>
+
+            <article class="signature-card reveal">
+              <div class="signature-image"><img src="assets/fruit-plate.jpg" alt="Fruit pancakes" /></div>
+              <div class="signature-copy">
+                <span class="tag" data-i18n="tag_sweet">Sweet</span>
+                <h3 data-i18n="sig_3_title">Gyümölcsös palacsinta</h3>
+                <p data-i18n="sig_3_text">Friss, fotogén, vibráló. Képernyőn is rögtön átjön a brunch-vibe.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="menu-section section section-dark" id="menu">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow" data-i18n="menu_eyebrow">Menu highlights</p>
+            <h2 data-i18n="menu_title">Képernyőbarát menü kiemelések. Nem screenshot-halmozás, hanem tiszta, gyors áttekintés.</h2>
+          </div>
+
+          <div class="menu-grid">
+            <article class="menu-card reveal">
+              <h3 data-i18n="menu_col_1">Breakfast</h3>
+              <ul>
+                <li><span data-i18n="menu_1_item_1">Croissant</span><strong>990 Ft</strong></li>
+                <li><span data-i18n="menu_1_item_2">Salmon croissant</span><strong>2590 Ft</strong></li>
+                <li><span data-i18n="menu_1_item_3">Superfood breakfast</span><strong>3250 Ft</strong></li>
+              </ul>
+            </article>
+
+            <article class="menu-card reveal">
+              <h3 data-i18n="menu_col_2">Brunch plates</h3>
+              <ul>
+                <li><span data-i18n="menu_2_item_1">Goulash soup</span><strong>2750 Ft</strong></li>
+                <li><span data-i18n="menu_2_item_2">Guacamole toast</span><strong>3250 Ft</strong></li>
+                <li><span data-i18n="menu_2_item_3">Salmon & cream cheese baguette</span><strong>2990 Ft</strong></li>
+              </ul>
+            </article>
+
+            <article class="menu-card reveal">
+              <h3 data-i18n="menu_col_3">Coffee & non coffee</h3>
+              <ul>
+                <li><span data-i18n="menu_3_item_1">Espresso</span><strong>640 Ft</strong></li>
+                <li><span data-i18n="menu_3_item_2">Matcha latte</span><strong>1290 Ft</strong></li>
+                <li><span data-i18n="menu_3_item_3">Dirty chai latte</span><strong>1690 Ft</strong></li>
+              </ul>
+            </article>
+
+            <article class="menu-card reveal accent-card">
+              <h3 data-i18n="menu_col_4">Drinks & sweets</h3>
+              <ul>
+                <li><span data-i18n="menu_4_item_1">Pancake with fruits & maple syrup</span><strong>3290 Ft</strong></li>
+                <li><span data-i18n="menu_4_item_2">Homemade lemonade</span><strong>1090 Ft</strong></li>
+                <li><span data-i18n="menu_4_item_3">Mimosa</span><strong>1850 Ft</strong></li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="gallery section" id="gallery">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow" data-i18n="gallery_eyebrow">Visual rhythm</p>
+            <h2 data-i18n="gallery_title">Jobb elhelyezésű képek, erősebb ritmus, sokkal rendezettebb összkép.</h2>
+          </div>
+
+          <div class="gallery-grid reveal">
+            <figure class="gallery-item tall"><img src="assets/croissant.jpg" alt="Croissant sandwich" /></figure>
+            <figure class="gallery-item wide"><img src="assets/storefront.jpg" alt="Storefront" /></figure>
+            <figure class="gallery-item"><img src="assets/quiche.jpg" alt="Quiche" /></figure>
+            <figure class="gallery-item"><img src="assets/fruit-plate.jpg" alt="Fruit plate" /></figure>
+            <figure class="gallery-item wide"><img src="assets/soup.jpg" alt="Soup and bread" /></figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact section section-contact" id="contact">
+        <div class="container">
+          <div class="section-heading reveal left">
+            <p class="eyebrow" data-i18n="contact_eyebrow">Contact & directions</p>
+            <h2 data-i18n="contact_title">Elérhetőségek külön blokkban, hogy a vendég egyből tudja, merre induljon.</h2>
+          </div>
+
+          <div class="contact-grid">
+            <div class="contact-panel reveal">
+              <div class="contact-card">
+                <p class="contact-label" data-i18n="contact_address_label">Cím</p>
+                <p>1062 Budapest, Andrássy út 79.</p>
+              </div>
+              <div class="contact-card">
+                <p class="contact-label" data-i18n="contact_phone_label">Telefon</p>
+                <p><a href="tel:+36202223893">+36 20 222 3893</a></p>
+              </div>
+              <div class="contact-card">
+                <p class="contact-label" data-i18n="contact_maps_label">Google Maps</p>
+                <p><a href="https://maps.google.com/?q=Caferol%20K%C3%A1v%C3%A9z%C3%B3%20Bistro%2C%201062%20Budapest%2C%20Andr%C3%A1ssy%20%C3%BAt%2079" target="_blank" rel="noreferrer" data-i18n="contact_maps_link">Útvonal megnyitása</a></p>
+              </div>
+              <div class="contact-card highlight">
+                <p class="contact-label" data-i18n="contact_note_label">Megjegyzés</p>
+                <p data-i18n="contact_note">A térképes blokk mobilon és desktopon is szépen működik, így a kapcsolat rész nem hullik szét.</p>
+              </div>
+            </div>
+
+            <div class="map-shell reveal" aria-label="Caferol on Google Maps">
+              <iframe
+                title="Caferol Google map"
+                src="https://www.google.com/maps?q=Caferol%20K%C3%A1v%C3%A9z%C3%B3%20Bistro%2C%201062%20Budapest%2C%20Andr%C3%A1ssy%20%C3%BAt%2079&z=15&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-shell">
+        <div class="footer-brand">
+          <span class="brand-mark small"><img src="assets/logo.png" alt="Caferol logo" /></span>
+          <div>
+            <strong>Caferol</strong>
+            <p data-i18n="footer_copy">Kávézó Bistro · Budapest · brunch · coffee</p>
+          </div>
+        </div>
+        <p class="footer-note">© <span id="year"></span> Caferol</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
